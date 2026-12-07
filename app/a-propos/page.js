@@ -1,7 +1,7 @@
 import SkillsRadar from "@/components/SkillsRadar";
 
 export const metadata = {
-  title: "À propos — Patron",
+  title: "À propos — Epiphane_Dev",
 };
 
 export default function APropos() {
@@ -14,7 +14,7 @@ export default function APropos() {
 
       <div className="mt-10 space-y-6 text-[15px] leading-relaxed text-fog">
         <p>
-          Je m&apos;appelle Epiphane Kouassi, on m&apos;appelle Patron. Je suis étudiant en BTS
+          Je m&apos;appelle Epiphane Kouassi, on m&apos;appelle Epiphane_Dev. Je suis étudiant en BTS
           Informatique, spécialisation développement d&apos;applications, et développeur
           full-stack freelance basé à Abidjan.
         </p>
@@ -42,7 +42,7 @@ export default function APropos() {
         <p className="font-mono text-xs uppercase tracking-widest text-mint">stack</p>
         <h2 className="mt-3 text-2xl font-semibold text-chalk">Un profil, six axes.</h2>
         <p className="mt-3 max-w-xl text-sm text-fog">
-          Survole un point ou une ligne pour voir le détail.
+          Le détail de chaque maîtrise est indiqué sous le graphique.
         </p>
         <div className="mt-10">
           <SkillsRadar />
