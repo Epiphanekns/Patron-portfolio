@@ -9,7 +9,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const project = getProject(params.slug);
   if (!project) return {};
-  return { title: `${project.name} — Patron` };
+  return { title: `${project.name} — Epiphane_Dev` };
 }
 
 export default function ProjectDetail({ params }) {
