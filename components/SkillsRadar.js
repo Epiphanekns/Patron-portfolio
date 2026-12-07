@@ -127,7 +127,7 @@ export default function SkillsRadar() {
               x={x}
               y={y}
               textAnchor={anchor}
-              className="font-mono"
+              className="hidden font-mono sm:block"
               fill={active === i ? "#EDEFF3" : "#AEB6C2"}
               fontSize="11"
             >
