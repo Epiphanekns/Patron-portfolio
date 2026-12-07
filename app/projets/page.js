@@ -2,7 +2,7 @@ import ProjectCard from "@/components/ProjectCard";
 import { PROJECTS } from "@/lib/projects";
 
 export const metadata = {
-  title: "Projets — Patron",
+  title: "Projets — Epiphane_Dev",
 };
 
 export default function Projets() {
