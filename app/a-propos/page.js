@@ -42,7 +42,7 @@ export default function APropos() {
         <p className="font-mono text-xs uppercase tracking-widest text-mint">stack</p>
         <h2 className="mt-3 text-2xl font-semibold text-chalk">Un profil, six axes.</h2>
         <p className="mt-3 max-w-xl text-sm text-fog">
-          Le détail de chaque maîtrise est indiqué sous le graphique.
+          Survole un point ou une ligne pour voir le détail.
         </p>
         <div className="mt-10">
           <SkillsRadar />
