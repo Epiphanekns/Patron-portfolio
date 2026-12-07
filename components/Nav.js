@@ -19,7 +19,7 @@ export default function Nav() {
     <header className="sticky top-0 z-50 border-b border-line/70 bg-ink/85 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link href="/" className="font-mono text-sm text-chalk focus-ring">
-          <span className="text-mint">~/</span>patron
+          <span className="text-mint">~/</span>Epiphane_Dev
         </Link>
 
         <nav className="hidden gap-8 font-mono text-sm sm:flex">
