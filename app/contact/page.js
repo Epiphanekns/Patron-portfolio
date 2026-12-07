@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Contact — Patron",
+  title: "Contact — Epiphane_Dev",
 };
 
 export default function Contact() {
