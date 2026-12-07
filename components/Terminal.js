@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const LINES = [
-  { prompt: "whoami", output: 'Epiphane "Patron" Kouassi — Développeur Full-Stack & AI Engineer' },
+  { prompt: "whoami", output: 'Epiphane_Dev — Développeur Full-Stack & AI Engineer' },
   {
     prompt: "cat focus.txt",
     output: "Intégration d'API IA (Claude, OpenAI) dans des produits SaaS pensés pour le marché ivoirien.",
@@ -72,7 +72,7 @@ export default function Terminal() {
         <span className="h-3 w-3 rounded-full bg-[#FF5F57]" />
         <span className="h-3 w-3 rounded-full bg-[#FEBC2E]" />
         <span className="h-3 w-3 rounded-full bg-[#28C840]" />
-        <span className="ml-3 font-mono text-xs text-fog">patron@abidjan: ~</span>
+        <span className="ml-3 font-mono text-xs text-fog">epiphane_dev@abidjan: ~</span>
       </div>
       <div className="px-5 py-5 font-mono text-[13px] leading-relaxed sm:text-sm">
         {typed.map((line, i) => (
