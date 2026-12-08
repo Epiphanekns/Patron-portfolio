@@ -2,14 +2,14 @@ export default function PhotoCard() {
   return (
     <div className="w-full max-w-xl overflow-hidden rounded-lg border border-line bg-panel shadow-2xl shadow-black/40">
       <div className="flex items-center justify-between border-b border-line px-4 py-3">
-        <span className="font-mono text-xs text-fog">image.jpg</span>
-        <span className="font-mono text-[11px] text-fog/70">896×1194</span>
+        <span className="font-mono text-xs text-fog">Epiphane Kouassi</span>
+        
       </div>
 
       <div className="relative aspect-[4/5] w-full" style={{ filter: "grayscale(0.6)" }}>
         <img
           src="/images/image.jpg"
-          alt="Epiphane « Patron » Kouassi"
+          alt="Epiphane_Dev"
           className="h-full w-full object-cover object-top grayscale contrast-110 brightness-90"
         />
         <div
