@@ -5,7 +5,7 @@ const STATUS_STYLES = {
   "en développement": "border-amber/40 text-amber bg-amber/10",
   mvp: "border-amber/40 text-amber bg-amber/10",
   "backend prêt": "border-amber/40 text-amber bg-amber/10",
-  "multi-plateforme": "border-mint/40 text-mint bg-mint/10",
+  "multi-plateforme": "border-mint/40 text-mint bg-mint/10", publié: "border-mint/40 text-mint bg-mint/10",
 };
 
 export default function ProjectCard({ name, slug, status, description, stack }) {
